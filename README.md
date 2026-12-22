@@ -32,13 +32,19 @@ Python & AI/ML Developer — Generative AI, RAG systems, FastAPI backends, and m
  
 Python developer working across **AI/ML** and **backend engineering**.
  
-Day to day I work on **multi-tenant SaaS architecture** — FastAPI, SQLAlchemy, PostgreSQL with row-level security, Celery, and a React/TypeScript frontend — alongside **Generative AI** projects using LLMs, RAG pipelines and vector search.
+Day to day I work on **backend systems** — FastAPI, SQLAlchemy, PostgreSQL, Celery and a React/TypeScript frontend — alongside **Generative AI** projects using LLMs, RAG pipelines and vector search.
  
 **What I build:** RAG chatbots • recommendation engines • ML prediction pipelines • production REST APIs • computer-vision workflows
  
 ---
  
 ## 🚀 Featured Projects
+ 
+### 👥 Employee Management System
+- **Python, FastAPI, SQLAlchemy, PostgreSQL**
+- **Celery** background jobs, **Redis**, **Alembic** migrations
+- **React + TypeScript + Vite** frontend
+- Automated test suite and CI pipeline
  
 ### 🩺 Health GenAI — RAG Healthcare Chatbot
 - **Python, Ollama, FastAPI**, embeddings and vector search
